@@ -2,6 +2,8 @@
 An Emacs package for rendering hats over characters, allowing words to
 be indexed quickly from any point in the buffer.
 
+/Part of [[https://emacslisten.org][Emacslisten]]./
+
 * Screenshots
 :PROPERTIES:
 :CUSTOM_ID: screenshots
